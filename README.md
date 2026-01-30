@@ -1,1 +1,3 @@
-# .github
+# *A Spiritual Awakening Story That Will Change How You See Life | The Power of Being Present*
+## *What if spiritual awakening isn’t about escaping life—but finally entering it? This deeply emotional and thought-provoking story follows John and his son Michael as they discover the true meaning of peace, presence, and oneness. Through simple moments—a flower blooming, birds singing, a quiet sunset—this story reveals a powerful spiritual truth: happiness has always been within you. If you’re feeling lost, overwhelmed, anxious, or disconnected… this video may change how you see life.* [More details…](https://spiritualkhazaana.com/web-stories/spiritual-awakening-story/)
+## #spiritualawakening #spiritualstories #shortstories #spiritualawakening #spiritualstories #shortstories #spirituality
